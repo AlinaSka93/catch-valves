@@ -65,7 +65,7 @@ function sleep(ms: number) {
 let bgMusic: HTMLAudioElement | null = null
 function playMusic() {
   if (!bgMusic) {
-    bgMusic = new Audio('/sounds/bg-music.mp3') // добавь свой файл
+    bgMusic = new Audio('sounds/bg-music.mp3') // добавь свой файл
     bgMusic.loop = true
     bgMusic.volume = 0.5
   }
@@ -247,7 +247,7 @@ const positions = [
 
 
 // Состояние корзины
-const basketImg = ref('/images/up.png')
+const basketImg = ref('images/up.png')
 const basketFlip = ref(false)
 //const basketStyle = reactive({ left: 0, top: 0, right: undefined, bottom: undefined })
 
@@ -264,7 +264,7 @@ updateBasketFlip(currentPositionIndex.value)
 function updateBasketFlip(index: number) {
   const pos = positions[index]
   basketFlip.value = pos.left !== undefined // зеркалим, если слева
-  basketImg.value = pos.top !== undefined ? '/images/up.png' : '/images/down.png'
+  basketImg.value = pos.top !== undefined ? 'images/up.png' : 'images/down.png'
 }
 
 // Перемещение корзины
